@@ -1,0 +1,83 @@
+
+header{
+    text-align: center;
+    color: rgb(0, 127, 231);
+    border-bottom: 2px solid #ddd;
+    flex-direction: column;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+}
+.logo img{
+    width: 250px;
+    display: block;
+    margin-bottom: 0%;
+}
+H1{
+    font-size: 20px;
+}
+id{
+    font-size: 30px;
+}
+.header-text h1{
+    margin-bottom: 2px;
+}
+.header-text p:first-of-type{
+    margin-top: 0%;
+}
+ul{
+    text-decoration: underline;
+    color: blueviolet;
+    padding: 10px 10px;
+}
+.columns{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.columns ul{
+    padding-left: 20px;
+}
+li{
+    margin: 25px;
+}
+.small-text{
+    display: block;
+    color: rgb(0, 123, 255);
+    font-size: 10px;
+    text-decoration: none;
+    margin: 5px 0px;
+}
+.content{
+    border-bottom: 2px solid#ddd;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+p{
+    justify-content: center;
+    text-align: center;
+    font-size: 10px;
+    color: rgb(0, 127, 231);
+}
+.mon-paragraphe{
+    color: rgb(0, 127, 231);
+    font-size: 14px;
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 15px;
+}
+.mention-legal{
+    color: blueviolet;
+    font-size: 15px;
+    text-decoration: underline;
+    text-align: left;
+}
+.Copyright{
+    color: rgb(0, 127, 231);
+    font-size: 15px;
+    text-align: left;
+}
